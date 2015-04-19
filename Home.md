@@ -1,7 +1,7 @@
 #  lingon-gpio
 
-- [[MotorController|motorController.md]]
-- [[Sr04Controller|sr04Controller.md]]
+- [[MotorController|motorController]]
+- [[Sr04Controller|sr04Controller]]
 
 ### Tips and tricks
 
