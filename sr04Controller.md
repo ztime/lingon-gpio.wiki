@@ -1,5 +1,7 @@
 # Sr04Controller
 
+HC-SR04 Ultrasonic ranging module
+
 ## Connections
 
 Uses two pins , one for triggering a measurment and one for reciving a pulse
@@ -12,7 +14,9 @@ Goes to "trigg" on the Sr04.
 ### Echo
 
 Goes to "echo" on the Sr04
-*Warning*
+
+**Warning**
+
 The trigger signal from the Sr04 is 5v and the RasPi ports works with 3.3v so you need
 to put a voltage divider in between the Sr04 and RasPi , otherwise you can destroy your 
 RasPi. 
@@ -33,6 +37,7 @@ Returns a new sensor that you can use.
 - boardmode
 
 TriggerPin and echoPin are explanied above.
+
 Boardmode is if you want to use the BCM numbering or the BOARD numbering for the gpio ports
 and it will default to BCM.
 
@@ -82,3 +87,10 @@ print('Distance: % cm' % distance)
 #done with sensor
 sensor.cleanup()
 ```
+
+## Todo
+
+- Return -1 if no obstacle was found (check datasheet for info)
+- Use the formula from the datasheet
+- Be able to cancel an ongoing measurement
+- Test how long the SETTLE_TIME should be 
